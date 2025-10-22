@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+# Keep original images but ignore large output files
+*.png
+!escher_*.png
+!mountain_*.png
+!portrait*.png
+!Osaka.png
+
+# Keep requirements but ignore large outputs
+!requirements.txt
+
+# Ignore large output files
+*_result.png
+*_panorama.png
+*_ransac.png
+*_correspondence.png
+*_transformed.png
+*_warped.png
+*_stitched.png
+my_panorama.png
+Van_Gogh_in_Osaka.png
+blended_result.png
+overlay_result.png
+before_ransac.png
+after_ransac.png
+homography_result.png
+
+# Keep small test images
+!IMG_*.png
